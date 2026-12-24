@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "run_id": "51312658479",
+  "run_id": "51569337934",
   "run_attempt": "1",
-  "run_number": "68",
+  "run_number": "69",
   "event": "schedule",
   "sha": "649fd7959a05e5cfc9a52f1c4d20b64e3615726b",
   "ref": "main",
-  "url": "https://github.com/kang250827-source/basedagents/actions/runs/51312658479/attempts/1",
-  "recorded_at": "2026-12-23T10:46:34.912Z",
+  "url": "https://github.com/kang250827-source/basedagents/actions/runs/51569337934/attempts/1",
+  "recorded_at": "2026-12-24T10:52:17.916Z",
   "matrix_status": "fail",
   "cells": [
     {
@@ -19,9 +19,9 @@
         "actual": "v20.20.2"
       },
       "status": "fail",
-      "install_ms": 2912,
-      "test_ms": 20383,
-      "job_ms": 36000,
+      "install_ms": 3389,
+      "test_ms": 20936,
+      "job_ms": 33000,
       "tests": {
         "total": 1289,
         "passed": 1288,
@@ -34,7 +34,7 @@
       "failed_cases": [
         "src/acquisition/report.test.ts › acquisition reports &gt; serves the bearer admin endpoint with CSV export, fail-closed auth"
       ],
-      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51312658479/job/158515568417"
+      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51569337934/job/159383863727"
     },
     {
       "cell": "api-node22",
@@ -45,9 +45,9 @@
         "actual": "v22.24.0"
       },
       "status": "fail",
-      "install_ms": 3388,
-      "test_ms": 16426,
-      "job_ms": 32000,
+      "install_ms": 4710,
+      "test_ms": 27747,
+      "job_ms": 43000,
       "tests": {
         "total": 1289,
         "passed": 1288,
@@ -60,7 +60,7 @@
       "failed_cases": [
         "src/acquisition/report.test.ts › acquisition reports &gt; serves the bearer admin endpoint with CSV export, fail-closed auth"
       ],
-      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51312658479/job/158515568531"
+      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51569337934/job/159383864329"
     },
     {
       "cell": "api-node24",
@@ -71,9 +71,9 @@
         "actual": "v24.24.0"
       },
       "status": "fail",
-      "install_ms": 55096,
-      "test_ms": 20452,
-      "job_ms": 85000,
+      "install_ms": 42033,
+      "test_ms": 14995,
+      "job_ms": 64000,
       "tests": {
         "total": 1289,
         "passed": 1288,
@@ -86,7 +86,7 @@
       "failed_cases": [
         "src/acquisition/report.test.ts › acquisition reports &gt; serves the bearer admin endpoint with CSV export, fail-closed auth"
       ],
-      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51312658479/job/158515568437"
+      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51569337934/job/159383864168"
     },
     {
       "cell": "python-3.9",
@@ -98,7 +98,7 @@
       "job_ms": null,
       "tests": null,
       "failed_cases": [],
-      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51312658479/job/158515568290",
+      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51569337934/job/159383864338",
       "job_conclusion": "failure"
     },
     {
@@ -110,9 +110,9 @@
         "actual": "3.13.18"
       },
       "status": "pass",
-      "install_ms": 11136,
-      "test_ms": 1949,
-      "job_ms": 21000,
+      "install_ms": 6891,
+      "test_ms": 786,
+      "job_ms": 15000,
       "tests": {
         "total": 115,
         "passed": 115,
@@ -121,7 +121,7 @@
         "source": "junit"
       },
       "failed_cases": [],
-      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51312658479/job/158515568458"
+      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51569337934/job/159383863926"
     },
     {
       "cell": "sdk-node22",
@@ -132,9 +132,9 @@
         "actual": "v22.24.0"
       },
       "status": "pass",
-      "install_ms": 5072,
-      "test_ms": 21831,
-      "job_ms": 38000,
+      "install_ms": 3961,
+      "test_ms": 21187,
+      "job_ms": 34000,
       "tests": {
         "total": 222,
         "passed": 222,
@@ -145,7 +145,7 @@
         "source": "vitest-summary"
       },
       "failed_cases": [],
-      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51312658479/job/158515568600"
+      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51569337934/job/159383864125"
     },
     {
       "cell": "sdk-node24",
@@ -156,9 +156,9 @@
         "actual": "v24.24.0"
       },
       "status": "pass",
-      "install_ms": 62282,
-      "test_ms": 21317,
-      "job_ms": 93000,
+      "install_ms": 50703,
+      "test_ms": 21040,
+      "job_ms": 79000,
       "tests": {
         "total": 222,
         "passed": 222,
@@ -169,7 +169,7 @@
         "source": "vitest-summary"
       },
       "failed_cases": [],
-      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51312658479/job/158515568355"
+      "job_url": "https://github.com/kang250827-source/basedagents/actions/runs/51569337934/job/159383864065"
     }
   ],
   "prod_smoke": {
@@ -177,7 +177,7 @@
     "method": "GET",
     "url": "https://api.basedagents.ai/v1/status",
     "http_code": 200,
-    "time_total_s": 0.349822,
+    "time_total_s": 0.659514,
     "curl_exit": 0,
     "response_keys": [
       "agentid",
@@ -193,7 +193,7 @@
       "verifications",
       "version"
     ],
-    "at": "2026-12-23T10:44:50Z",
+    "at": "2026-12-24T10:50:51Z",
     "requests_sent": 1
   }
 }
